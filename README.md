@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=2F6FA8&center=true&vCenter=true&width=700&lines=Zyntra;نطوّر+أنظمة+وحلولًا+برمجية+مخصصة;Custom+Software+%26+Business+Systems" alt="Zyntra" />
+# Zyntra
 
 ### نحوّل أفكار أعمالكم إلى أنظمة تعمل بكفاءة
 **Smart Systems. Built for Your Business.**
